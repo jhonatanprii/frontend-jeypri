@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>iCloud</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f5f5f7;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+/* Logo superior */
+
+.top-logo{
+    position:absolute;
+    top:15px;
+    left:20px;
+    display:flex;
+    align-items:center;
+    gap:8px;
+    font-size:20px;
+    font-weight:bold;
+    color:black;
+}
+
+.top-logo img{
+    width:14px;
+}
+
+/* Caja principal */
+
+.login-box{
+    width:620px;
+    background:white;
+    border-radius:35px;
+    padding:60px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.08);
+    text-align:center;
+}
+
+/* Logo centro */
+
+.center-logo img{
+    width:130px;
+    margin-bottom:25px;
+}
+
+/* Título */
+
+h1{
+    font-size:30px;
+    color:#1d1d1f;
+    margin-bottom:35px;
+}
+
+/* Input */
+
+.input-box input{
+    width:100%;
+    padding:18px;
+    border:2px solid #0071e3;
+    border-radius:14px;
+    font-size:18px;
+    outline:none;
+}
+
+/* Link */
+
+.create-account{
+    text-align:left;
+    margin-top:15px;
+    margin-bottom:35px;
+}
+
+.create-account a{
+    color:#0071e3;
+    text-decoration:none;
+    font-size:17px;
+}
+
+/* Texto */
+
+.info{
+    text-align:left;
+    color:#6e6e73;
+    font-size:15px;
+    line-height:1.5;
+    margin-bottom:35px;
+}
+
+/* Botones */
+
+.buttons{
+    display:flex;
+    gap:15px;
+}
+
+.continue-btn{
+    flex:1;
+    background:#3a31e3;
+    border:none;
+    padding:16px;
+    border-radius:12px;
+    color:white;
+    font-size:18px;
+    cursor:pointer;
+}
+
+.iphone-btn{
+    flex:1;
+    background:black;
+    border:none;
+    padding:5px;
+    border-radius:12px;
+    color:white;
+    font-size:18px;
+    cursor:pointer;
+}
+
+/* Texto abajo */
+
+.bottom-text{
+    margin-top:18px;
+    color:#6e6e73;
+    font-size:14px;
+}
+
+</style>
+
+</head>
+<link rel="icon" type="image/png" href="logo3.png">
+<body>
+
+<!-- Logo arriba -->
+
+<div class="top-logo">
+    <img src="images/apple.png" alt="">
+    <span>iCloud</span>
+</div>
+
+<!-- Caja -->
+
+<div class="login-box">
+
+    <!-- Logo centro -->
+
+    <div class="center-logo">
+        <img src="images/img.jpg" alt="">
+    </div>
+
+    <!-- Título -->
+
+    <!-- Imagen -->
+
+    <div class="center-logo">
+        <img src="images/logo2.png" alt="">
+    </div>
+
+    <h1>
+        Iniciar sesión con la cuenta de Apple
+    </h1>
+
+    <!-- Input -->
+
+    <div class="input-box">
+        <input type="text" placeholder="Correo o número de teléfono">
+    </div>
+
+    <!-- Crear cuenta -->
+
+    <div class="create-account">
+        <a href="#">Crear tu cuenta de iCloud</a>
+    </div>
+
+    <!-- Información -->
+
+    <div class="info">
+        La información de tu cuenta se usa para permitirte iniciar sesión
+        y acceder a tus datos de manera segura. Tu información permanece
+        protegida y cifrada para mayor seguridad.
+    </div>
+
+    <!-- Botones -->
+
+    <div class="buttons">
+
+        <a href="contraseña.html" aria-label="Continuar">
+            <button type="button" class="continue-btn" id="btnContinuar">
+                Continuar
+            </button>
+        </a>
+
+        <button class="iphone-btn" type="button" onclick="document.location.href='contraseña.html'">
+            Iniciar sesión con el iPhone
+        </button>
+
+    </div>
+
+    <!-- Texto -->
+
+    <div class="bottom-text">
+        Requiere un dispositivo con iOS 17 o posterior.
+    </div>
+
+</div>
+
+<div id="status" style="margin-top:18px;color:#6e6e73;font-size:14px;min-height:18px;"></div>
+
+</body>
+</html>
